@@ -1,0 +1,52 @@
+h1 {
+    margin: auto;
+    text-align: center;
+    background-color: rgb(149, 149, 149);
+    width: 350px;
+    border-radius: 15px;
+    padding: 10px;
+}
+.left-button {
+    position: absolute;
+    top: 200px;
+    left: 10px;
+    width: auto;
+    height: auto;
+    font-size: 50px;
+    padding: 5px;
+    z-index: 1;
+}
+
+.right-button {
+    position: absolute;
+    top: 200px;
+    right: 10px;
+    width: auto;
+    height: auto;
+    font-size: 50px;
+    padding: 5px;
+    z-index: 1;
+}
+
+
+.container {
+    width: 500px;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    display: flexbox;
+}
+.cards {
+    display: flexbox;
+    overflow: hidden;
+    width: 500px;
+    height: 400px;
+    position: relative;
+   
+}
+
+.card {
+    min-width: 200px;
+    background-color: rgb(255, 255, 255);\
+    gap: 30px;
+}
