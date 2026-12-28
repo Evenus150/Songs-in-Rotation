@@ -1,10 +1,18 @@
-body {
-    background-color: rgb(205, 205, 205);
+:root {
+    --r: 100 ;
+    --g: 100 ;
+    --b: 100 ;
+}
+
+
+html {
+    background: linear-gradient(rgb(255, 255, 255),rgb(var(--r), var(--g), var(--b)));
     text-align: center;
+    min-height: 100vh;
 }
 
 button {
-    background-color: rgb(41, 41, 41);
+    background-color: rgb(var(--r), var(--g), var(--b));
     border-style:ridge;
     color: rgb(255, 255, 255);
 }
@@ -12,7 +20,7 @@ button {
 h1 {
     margin: auto;
     text-align: center;
-    background-color: rgb(149, 149, 149);
+    background-color: rgb(var(--r), var(--g), var(--b));
     width: 350px;
     border-radius: 15px;
     padding: 10px;
@@ -38,7 +46,7 @@ h1 {
 .right-button {
     position: absolute;
     top: 280px;
-    right: 10px;px;
+    right: 10px;
     width: auto;
     height: auto;
     font-size: 50px;
@@ -85,7 +93,7 @@ h1 {
     
 }
 
-#card1 {
+#card1, #card6 {
     background-color: rgb(10, 43, 25);
     color: rgb(212, 212, 158);
     font-family:Georgia, 'Times New Roman', Times, serif;
@@ -109,7 +117,7 @@ h1 {
     font-family:monospace;
 }
 
-#card5 {
+#card5, #card0 {
     background-color: rgb(130, 213, 255);
     color: rgb(23, 7, 72);
     font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
